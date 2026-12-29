@@ -879,6 +879,7 @@
   document.getElementById('go').addEventListener('click', function () {
     initAudio(); chime(4, 0.04);
     gStart = performance.now() + 250;
+    document.body.classList.add('clear');
     setTimeout(function () { document.querySelector('.btns').classList.add('on'); }, 4600);
     if (document.fonts) document.fonts.load('60px "Great Vibes"');
     applySize();
